@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://riftborn.us"><img src="media/readme/banner.jpg" alt="Riftborn, a PS1-style browser shooter" width="860"></a>
+<a href="https://riftborn.us"><img src="media/readme/banner-3-0.jpg" alt="Riftborn, a PS1-style browser shooter" width="860"></a>
 
 ### A PS1-style browser shooter
 
@@ -23,7 +23,7 @@ Riftborn is a top-down survival shooter with chunky PS1-era graphics: low-poly w
 - **Play anywhere.** Mouse and keyboard, a controller, or touch controls on a phone. Sign in to keep your progress across devices and chase the Campaign, Endless, Daily and Co-op leaderboards.
 
 <div align="center">
-<img src="media/readme/title.jpg" alt="The Riftborn 3.0.1 main menu" width="860">
+<img src="media/readme/title-3-0.jpg" alt="The Riftborn 3.0.1 main menu" width="860">
 </div>
 
 ## The worlds
