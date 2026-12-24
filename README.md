@@ -1,13 +1,12 @@
 <div align="center">
 
-<a href="https://riftborn.us"><img src="media/readme/banner-3-0.jpg" alt="Riftborn, a PS1-style browser shooter" width="860"></a>
+<a href="https://riftborn.us"><img src="media/readme/portal.jpg" alt="Riftborn, a PS1-style browser shooter" width="860"></a>
 
 ### A PS1-style browser shooter
 
 Free. No download. Plays in your browser on desktop, phone or controller.
 
-<a href="https://riftborn.us"><img src="https://img.shields.io/badge/PLAY_NOW-riftborn.us-8F5BFF?style=for-the-badge&labelColor=1b1530" alt="Play now at riftborn.us"></a>
-<a href="https://discord.gg/6yWgAByvD2"><img src="https://img.shields.io/badge/DISCORD-Join_the_server-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=1b1530" alt="Join the Discord"></a>
+**[Play Riftborn](https://riftborn.us)** · [Explore the worlds](#the-worlds) · [Join the Discord](https://discord.gg/6yWgAByvD2)
 
 </div>
 
@@ -15,16 +14,20 @@ Free. No download. Plays in your browser on desktop, phone or controller.
 
 Riftborn is a top-down survival shooter with chunky PS1-era graphics: low-poly worlds, pixelated textures and moody retro lighting. You drop into a rift-torn world, aim and fire by hand, dash through the horde and grow stronger as you level up. Clear each world's kill target, survive its Keeper, then step through the portal into the next world.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="media/readme/world-sketchbook.jpg">
+    <img src="media/readme/worlds.gif" alt="Gameplay in the rain of The Boroughs, the hand-drawn Sketchbook, a crowded meadow and a fight against the Orrery." width="720">
+  </picture>
+</p>
+
+- **Crossfire.** In 3.1.0, ten gun pairings unlock special combos. Look for the matching pair when you level up.
 - **Four ways to play.** **Campaign** branches across nine worlds to the Rift Warden. **Endless** descends through Fracture depths with stacking Fracture Laws, Fork portals, Corrupted worlds and Rift events. **Daily Rift** deals one shared three-world gauntlet a day with rules, a bounty, medals and a chips shop. **Expedition** pairs two players online on one oversized map.
 - **Aim it yourself.** Every shot is manual, and terrain and cover really block bullets.
 - **Build your run.** Carry two guns into a run, level up through common, rare and epic cards, weapon lanes and major mods, and trade risk for reward at Skull Trials, curses and relics.
 - **Nine worlds, nine Keepers.** Branching rifts lead from Meadows and Ember Caldera to 1931 noir in The Boroughs, alien mesas in The Starfall and a living crayon drawing in The Sketchbook.
 - **Make it yours.** Unlock characters, colours, badges, dash trails, titles, cursors and texture packs, and tune the PS1 look with Retro Dials.
 - **Play anywhere.** Mouse and keyboard, a controller, or touch controls on a phone. Sign in to keep your progress across devices and chase the Campaign, Endless, Daily and Co-op leaderboards.
-
-<div align="center">
-<img src="media/readme/title-3-0.jpg" alt="The Riftborn 3.0.1 main menu" width="860">
-</div>
 
 ## The worlds
 
